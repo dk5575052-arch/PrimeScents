@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bergamot",
+    "name": "Bergamot",
+    "family": "citrus",
+    "description": "A bright citrus note often used to add freshness and lift to fragrance compositions.",
+    "character": ["fresh", "zesty", "green"]
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "family": "citrus",
+    "description": "A crisp, sparkling citrus impression commonly associated with freshness.",
+    "character": ["fresh", "zesty", "bright"]
+  },
+  {
+    "id": "lavender",
+    "name": "Lavender",
+    "family": "aromatic",
+    "description": "An aromatic herbaceous note with a clean floral character.",
+    "character": ["herbal", "floral", "clean"]
+  },
+  {
+    "id": "rose",
+    "name": "Rose",
+    "family": "floral",
+    "description": "A classic floral note that can smell fresh, petal-like, fruity, or rich depending on its expression.",
+    "character": ["floral", "soft", "romantic"]
+  },
+  {
+    "id": "jasmine",
+    "name": "Jasmine",
+    "family": "floral",
+    "description": "A prominent white-floral note often described as rich, sweet, and heady.",
+    "character": ["white-floral", "sweet", "rich"]
+  },
+  {
+    "id": "sandalwood",
+    "name": "Sandalwood",
+    "family": "woody",
+    "description": "A smooth woody note commonly associated with creamy, soft, and warm impressions.",
+    "character": ["woody", "creamy", "soft"]
+  },
+  {
+    "id": "cedarwood",
+    "name": "Cedarwood",
+    "family": "woody",
+    "description": "A dry woody note that can give a fragrance structure and a pencil-shaving-like impression.",
+    "character": ["woody", "dry", "earthy"]
+  },
+  {
+    "id": "vetiver",
+    "name": "Vetiver",
+    "family": "woody",
+    "description": "A root-derived perfumery material often associated with earthy, dry, green, and smoky facets.",
+    "character": ["earthy", "green", "smoky"]
+  },
+  {
+    "id": "vanilla",
+    "name": "Vanilla",
+    "family": "gourmand",
+    "description": "A familiar sweet note used to create warm, creamy, and dessert-like impressions.",
+    "character": ["sweet", "creamy", "warm"]
+  },
+  {
+    "id": "patchouli",
+    "name": "Patchouli",
+    "family": "woody",
+    "description": "A distinctive earthy and woody note that can add depth to a composition.",
+    "character": ["earthy", "woody", "深"]
+  },
+  {
+    "id": "amber",
+    "name": "Amber accord",
+    "family": "amber",
+    "description": "A broad perfumery accord style often built to suggest warmth, resinous sweetness, and softness; it is not one single raw material.",
+    "character": ["warm", "resinous", "sweet"]
+  },
+  {
+    "id": "musk",
+    "name": "Musk",
+    "family": "musk",
+    "description": "A broad group of perfumery materials and accords often used to create soft, clean, powdery, or skin-like effects.",
+    "character": ["soft", "clean", "powdery"]
+  }
+]
