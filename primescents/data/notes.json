@@ -67,7 +67,7 @@
     "name": "Patchouli",
     "family": "woody",
     "description": "A distinctive earthy and woody note that can add depth to a composition.",
-    "character": ["earthy", "woody", "深"]
+    "character": ["earthy", "woody", "deep"]
   },
   {
     "id": "amber",
